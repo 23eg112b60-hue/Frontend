@@ -5,7 +5,7 @@ function ViewSkills() {
   const [skills, setSkills] = useState([]);
 
   useEffect(() => {
-    axios.get("http://localhost:8080/skills/all")
+    axios.get("https://skill-exchange-backend-1.onrender.com/skills/all")
       .then((res) => {
         console.log("DATA:", res.data);
         setSkills(res.data);
